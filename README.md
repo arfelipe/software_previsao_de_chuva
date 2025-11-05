@@ -1,12 +1,12 @@
-# 🌧️ Projeto: Sistema de Previsão de Chuva em Belo Horizonte (Desenvolvimento 100% IA)
+# 🌧️ Projeto: Sistema de Previsão de Chuva em Belo Horizonte
 
 Este repositório contém o código de um sistema de alerta de chuva em tempo real, desenvolvido como estudo de caso para demonstrar o uso exclusivo de plataformas de Inteligência Artificial (LLMs e Copilots) em todo o ciclo de vida do desenvolvimento de software (SDLC).
 
 O sistema prevê a **probabilidade de chuva** com 24 horas de antecedência para a estação **Belo Horizonte - Pampulha (MG)**.
 
-## 🚀 Arquitetura do Software (Gerada por IA)
+## 🚀 Arquitetura do Software
 
-O software é estruturado em três camadas, todas com código gerado por IA:
+O software é estruturado em três camadas:
 
 | Camada | Tecnologia Principal | Função |
 | :--- | :--- | :--- |
@@ -14,14 +14,12 @@ O software é estruturado em três camadas, todas com código gerado por IA:
 | **Backend** | FastAPI (Python) | API RESTful que carrega o modelo de ML e fornece o *endpoint* `/predict/`. |
 | **Modelo de ML** | Random Forest Classifier | Algoritmo otimizado para **segurança (Recall)**, responsável pela previsão binária de chuva (Chove/Não Chove). |
 
-## 🛠️ Metodologia e Otimização (O Foco da IA)
+## 🛠️ Metodologia e Otimização
 
-A experiência demonstrou a capacidade de **iteração rápida** da IA para corrigir falhas críticas no modelo:
 
-1.  **Geração Inicial:** A IA gerou modelos de **Regressão** que falharam nos testes (R² negativo), exigindo correção humana.
-2.  **Otimização Crítica:** Após a falha inicial, a IA foi instruída a mudar para um problema de **Classificação** e, posteriormente, a usar **Grid Search** focado no **Recall (Segurança)**.
-3.  **Resultado:** O modelo final corrigiu a falha crítica, reduzindo os *False Negatives* (erros de não alertar sobre chuva) de **59 para apenas 5**, provando a eficácia da IA sob supervisão.
-
+1.  **Geração Inicial:** Geração de modelos de **Regressão** que falharam nos testes (R² negativo), exigindo correção.
+2.  **Otimização Crítica:** Após a falha inicial, mudança para um problema de **Classificação** e, posteriormente, a usar **Grid Search** focado no **Recall (Segurança)**.
+3.  **Resultado:** O modelo final corrigiu a falha crítica, reduzindo os *False Negatives*.
 ## ⚙️ Como Rodar o Software (Localmente)
 
 Para executar o software completo em sua máquina, você precisa das seguintes bibliotecas e seguir a ordem correta de execução.
